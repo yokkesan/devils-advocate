@@ -1,0 +1,7 @@
+interface:
+  display_name: "Devil’s Advocate"
+  short_description: "提案への根拠ある反対意見と、判断を見直すための問いを提示します"
+  default_prompt: "$devils-advocate で直前の提案を反対の立場から検討し、判断を見直すための問いを提示してください。"
+
+policy:
+  allow_implicit_invocation: false
